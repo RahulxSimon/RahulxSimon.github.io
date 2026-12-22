@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rahul D. | Engineering the Future</title>
 <meta name="claude:search" content="Portfolio website of Rahul D., an electronics and communication engineering student. A dark page with royal blue particles that shift between a galaxy, a sound wave and a self-assembling chip, followed by projects, skills, future ideas and contact links.">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Geist:wght@200;300;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#02040c;--ink:#eef6f5;--dim:#9ab3b4;--line:#ffffff24;--teal:#7f9cff;--paper:#f3f5f4;--dark:#0c1516;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -36,6 +36,11 @@ summary::after{content:"+"}[open] summary::after{content:"−"}details p{padding
 .panel{text-shadow:0 0 8px #02040c}@media(max-width:800px){#projects,#lab{padding-top:55vh}}
 .blast{position:fixed;inset:0;z-index:9;pointer-events:none;background:radial-gradient(circle,#fff,#7f9cff 18%,#4169e155 40%,transparent 65%);animation:boom 1.4s ease-out forwards}.blast::after{content:"";position:absolute;left:50%;top:50%;width:20vmax;height:20vmax;margin:-10vmax;border-radius:50%;border:3px solid #cdd8ff;box-shadow:0 0 40px #4169e1;animation:ring 1.4s ease-out forwards}
 @keyframes boom{0%{opacity:0;transform:scale(.05)}20%{opacity:1}100%{opacity:0;transform:scale(2.5)}}@keyframes ring{from{transform:scale(0)}to{transform:scale(8);opacity:0}}@media(prefers-reduced-motion:reduce){.blast{display:none}}
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:56px;align-content:center}.talk h2{font:700 clamp(52px,8vw,112px)/1 Oswald,sans-serif;text-transform:uppercase}.talk h2 i{color:#7f9cff;font-style:normal}.talk p{margin-bottom:24px;font-size:19px}.row{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}.row b{min-width:80px;font-weight:500}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;align-content:start}label.w{grid-column:1/-1}input,textarea{display:block;width:100%;margin-top:8px;padding:14px;background:#12151fdd;border:1px solid #ffffff30;border-radius:8px;color:var(--ink);font:inherit}form button{justify-self:start;padding:18px 32px;background:#1f5bff;color:#fff;border:0;font:500 16px Geist,sans-serif;cursor:pointer}
+.up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:10px;background:#1f5bff;display:grid;place-items:center;font-size:22px;z-index:6}
+.cur{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px;border-radius:50%;background:#6f8fff;box-shadow:0 0 10px #4169e1;pointer-events:none;z-index:10;opacity:0}.cur.big{transform:scale(2);opacity:.6!important}.spark{position:fixed;margin:-6px 0 0 -6px;border-radius:50%;background:#4169e1;pointer-events:none;z-index:10;opacity:0}.nocur input,.nocur textarea{cursor:text!important}
+.nocur,.nocur *{cursor:none!important}
 footer{text-align:center;padding:30px 6vw;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
 </style></head><body>
 <canvas id="c" aria-hidden="true"></canvas><div class="glow"></div><div class="blast" aria-hidden="true"></div>
@@ -49,7 +54,8 @@ footer{text-align:center;padding:30px 6vw;border-top:1px solid var(--line);color
 <section id="about" class="about" data-s="1">
 <h2>Learn continuously,<br>innovate fearlessly</h2>
 <div><p>I’m an engineering student at KPR Institute of Engineering and Technology, interested in electronics, embedded systems, IoT, robotics and software. I turn ideas into practical prototypes that solve real problems.</p>
-<p>My vision is to become an innovative engineer and pilot who makes a positive impact on society. Work together. Build the future.</p></div>
+<p>My vision is to become an innovative engineer and pilot who makes a positive impact on society. Work together. Build the future.</p>
+<p>I learn best by building: connecting sensors, writing code, testing and fixing. Leading two projects has taught me to plan work, share tasks and explain ideas clearly.</p></div>
 <div class="stats"><div><b>2026–2030</b>B.E. ECE, KPRIET</div><div><b>2 projects</b>Led as Team Leader</div><div><b>IoT</b>Arduino and connected devices</div><div><b>Coimbatore</b>Tamil Nadu, India</div></div>
 </section>
 <section id="skills" data-s="6">
@@ -59,6 +65,8 @@ footer{text-align:center;padding:30px 6vw;border-top:1px solid var(--line);color
 <div><b>Technical</b>Electronics, IoT, Arduino, ESP32, embedded systems, basic AI, hardware prototyping</div>
 <div><b>Professional</b>Leadership, problem-solving, teamwork, quick learning, project management, communication</div>
 <div><b>Tools</b>Arduino IDE, GitHub, GitHub Desktop, KiCad, Fusion 360, Word, Excel, PowerPoint</div>
+<div><b>Sensing and control</b>Reading GPS and LDR inputs, driving servo motors, sending GSM alerts</div>
+<div><b>Design</b>Circuit work in KiCad and 3D modelling in Fusion 360</div>
 </div>
 </section>
 <section id="projects" data-s="4">
@@ -68,11 +76,13 @@ footer{text-align:center;padding:30px 6vw;border-top:1px solid var(--line);color
 <article><h3>Smart fishing boat SOS and tracking</h3><p>Working prototype · Team Leader</p>
 <details open><summary>Problem</summary><p>Fishermen face emergencies at sea from unexpected weather, communication failures and navigation difficulties.</p></details>
 <details><summary>Features</summary><p>Live GPS tracking, GSM emergency SMS, automatic SOS notification concept, ESP32 monitoring and a Wi-Fi dashboard. Planned: LoRa and AI drift prediction.</p></details>
-<details><summary>Technologies</summary><p>ESP32, GPS module, GSM module, Arduino IDE, IoT, web dashboard.</p></details></article>
+<details><summary>Technologies</summary><p>ESP32, GPS module, GSM module, Arduino IDE, IoT, web dashboard.</p></details>
+<details><summary>How it works</summary><p>The GPS module gives the boat’s position to the ESP32. An SOS alert is sent as an SMS through GSM, and a Wi-Fi dashboard shows the system. GSM needs mobile coverage, so LoRa is planned as a future addition.</p></details></article>
 <article hidden><h3>Smart Solar Tracking System</h3><p>Completed · Team Leader</p>
 <details open><summary>What it does</summary><p>Turns a solar panel automatically according to sunlight intensity.</p></details>
 <details><summary>Features</summary><p>LDR light sensing, automatic sunlight detection, servo panel movement and alignment.</p></details>
-<details><summary>Technologies</summary><p>Arduino, LDR sensors, servo motors, embedded systems, electronics.</p></details></article>
+<details><summary>Technologies</summary><p>Arduino, LDR sensors, servo motors, embedded systems, electronics.</p></details>
+<details><summary>How it works</summary><p>The Arduino compares light readings from the LDR sensors and turns the servo towards the brighter side until the readings are balanced.</p></details></article>
 <p id="step" aria-live="polite"></p><button class="btn s" id="re">Rebuild the chip</button>
 </div>
 </section>
@@ -83,24 +93,40 @@ footer{text-align:center;padding:30px 6vw;border-top:1px solid var(--line);color
 <details open><summary>Goal</summary><p>A tracked robot to assist rescue teams in disaster-affected areas.</p></details>
 <details><summary>Proposed features</summary><p>Remote control, camera monitoring, live video, obstacle detection, human detection assistance, wireless communication.</p></details>
 <details><summary>Technologies</summary><p>ESP32, robotics, sensors, computer vision.</p></details>
+<details><summary>Why it matters</summary><p>A robot could look into unsafe or narrow spaces first, giving rescue teams information before people go in.</p></details>
+<details><summary>Current stage</summary><p>Concept only. It has not been built or tested.</p></details>
 </div></section>
 <section id="achievements" data-s="1"><h2>Achievements and learning</h2>
 <div class="stats">
 <div><b>Technical learning</b>Semiconductor technology, AI proficiency, ECE, IoT and embedded systems</div>
 <div><b>Project experience</b>Team Leader for FisherSafe360 and Smart Solar Tracking System</div>
+<div><b>Practical work</b>One completed Arduino system and one working ESP32 prototype</div>
 <div><b>Strengths</b>Leadership, innovation, problem-solving, team collaboration</div>
 </div></section>
 <section id="education" data-s="7"><h2>Education</h2>
-<h3>KPR Institute of Engineering and Technology</h3><p>B.E. Electronics and Communication Engineering<br>2026 to 2030, expected graduation 2030</p></section>
-<section id="contact" class="end" data-s="3">
-<h2>Let’s talk.</h2>
-<a class="btn s" href="mailto:rahulgokulapriya@gmail.com">rahulgokulapriya@gmail.com</a>
-<a href="tel:+919361076408">+91 93610 76408</a>
-<div><a class="btn" href="https://github.com/RahulxSimon" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/rahul-d-039456431" target="_blank" rel="noopener">LinkedIn</a></div>
+<h3>KPR Institute of Engineering and Technology</h3><p>B.E. Electronics and Communication Engineering<br>2026 to 2030, expected graduation 2030</p><h3 style="margin-top:24px">Areas of interest</h3><p>Electronics, embedded systems, IoT,<br>robotics and software development</p></section>
+<section id="contact" class="talk" data-s="3">
+<div><h2>Let’s create<br>together<i>.</i></h2>
+<p>I’m an electronics and communication student who likes building working prototypes. If you have an internship, a project or an idea to discuss, send me a message.</p>
+<a class="row" href="mailto:rahulgokulapriya@gmail.com"><b>Email</b>rahulgokulapriya@gmail.com</a>
+<a class="row" href="tel:+919361076408"><b>Phone</b>+91 93610 76408</a>
+<a class="row" href="https://www.linkedin.com/in/rahul-d-039456431" target="_blank" rel="noopener"><b>LinkedIn</b>Rahul D</a>
+<a class="row" href="https://github.com/RahulxSimon" target="_blank" rel="noopener"><b>GitHub</b>RahulxSimon</a></div>
+<form id="msg"><label>Your name<input name="n" required></label><label>Your email<input name="e" type="email" required></label><label class="w">Subject<input name="s" required></label><label class="w">Message<textarea name="m" rows="7" required></textarea></label><button>Send message →</button></form>
 </section>
+<a class="up" href="#home" aria-label="Back to top">↑</a>
 </main>
 <footer>Engineering the Future – Rahul D.<br>Electronics | Innovation | Technology | Aviation<br>© 2026 Rahul D. All Rights Reserved.</footer>
 <script>
+document.getElementById('msg').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),v=k=>d.get(k);location.href='mailto:rahulgokulapriya@gmail.com?subject='+encodeURIComponent(v('s'))+'&body='+encodeURIComponent(v('m')+'\n\nFrom: '+v('n')+' ('+v('e')+')')};
+if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const r=document.body.appendChild(document.createElement('div'));r.className='cur';document.documentElement.classList.add('nocur');const chain=Array.from({length:10},(_,i)=>{const d=document.body.appendChild(document.createElement('i'));d.className='spark';d.style.width=d.style.height=12-i+'px';return{d,x:0,y:0}});
+let tx,ty;
+addEventListener('pointermove',e=>{if(tx===undefined)chain.forEach(c=>{c.x=e.clientX;c.y=e.clientY;c.d.style.opacity=.9});tx=e.clientX;ty=e.clientY;r.style.opacity=1;r.style.left=tx+'px';r.style.top=ty+'px';r.classList.toggle('big',!!e.target.closest('a,button,summary'))});
+(function follow(){let x=tx,y=ty;if(x!==undefined)chain.forEach(c=>{c.x+=(x-c.x)*.35;c.y+=(y-c.y)*.35;x=c.x;y=c.y;c.d.style.left=x+'px';c.d.style.top=y+'px'});requestAnimationFrame(follow)})()}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const io=new IntersectionObserver(es=>{let n=0;es.forEach(({target:t,isIntersecting:v})=>{if(!v){t.seen=0;return}if(t.seen)return;t.seen=1;t.animate([{opacity:0,translate:'0 40px'},{opacity:1,translate:'0 0'}],{duration:600,delay:n++*110,easing:'ease-out',fill:'backwards'})})});
+document.querySelectorAll('section h2,section h3,.stats>div,.panel>p,.panel>div,.panel article,.panel details,#about p,#education>p,.talk p,.row,form>*').forEach(el=>io.observe(el))}
 const c=document.getElementById('c'),x=c.getContext('2d'),N=innerWidth<700?4500:13000,T=Math.PI*2,R=Math.random;
 let W,H,mx=0,my=0;
 const size=()=>{const d=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)};
