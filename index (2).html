@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rahul D. | Engineering the Future</title>
+<meta name="claude:search" content="Portfolio website of Rahul D., an electronics and communication engineering student. A dark page with royal blue particles that shift between a galaxy, a sound wave and a self-assembling chip, followed by projects, skills, future ideas and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Geist:wght@200;300;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#02040c;--ink:#eef6f5;--dim:#9ab3b4;--line:#ffffff24;--teal:#7f9cff;--paper:#f3f5f4;--dark:#0c1516;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Geist,system-ui,sans-serif;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+.glow{position:fixed;inset:0;background:radial-gradient(60% 45% at 0 0,#4169e155,transparent),radial-gradient(60% 50% at 100% 90%,#27408b77,transparent),radial-gradient(40% 40% at 90% 0,#4169e140,transparent)}
+main,footer{position:relative}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:clamp(12px,3vw,30px);padding:10px 18px;background:#04101299;backdrop-filter:blur(12px);border:1px solid var(--line);border-top:0;white-space:nowrap;font-size:14px;max-width:96vw;overflow-x:auto}
+a{color:inherit;text-decoration:none}a:hover{color:var(--teal)}:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+section{min-height:100vh;padding:90px 6vw 50px}
+h1,h2{font-weight:200;line-height:1.02;letter-spacing:-.03em}
+h1{font-size:clamp(48px,9vw,128px)}h2{font-size:clamp(38px,6vw,80px);margin-bottom:28px}
+h3{font-weight:300;font-size:26px;line-height:1.25}
+.hero{display:flex;flex-direction:column;justify-content:space-between}
+.foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end;border-top:1px solid var(--line);padding-top:20px}
+.foot p{max-width:46ch}.btn{display:inline-block;padding:12px 26px;border:1px solid var(--line);margin:0 8px 8px 0}
+.btn.s{background:var(--ink);color:var(--dark)}
+.about{text-align:center;display:flex;flex-direction:column;justify-content:space-between}
+.about p{max-width:60ch;margin:0 auto 14px}
+.stats,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:24px}
+.stats div{border-left:1px solid var(--line);padding-left:16px;text-align:left;color:var(--dim)}
+.stats b{display:block;font:200 30px Geist,sans-serif;color:var(--ink)}
+.light{background:var(--paper);color:var(--dark);min-height:0;padding-bottom:90px}
+.light a:hover{color:#27408b}
+.grid article{border-top:1px solid #0c151633;padding-top:20px}.grid p,.grid ul{margin-top:10px}.grid ul{padding-left:18px}
+details{border-bottom:1px solid #0c151633}summary{cursor:pointer;padding:18px 0;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+"}[open] summary::after{content:"−"}details p{padding-bottom:18px;max-width:70ch}
+.end{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px}
+.panel{max-width:520px}.panel h2{font-size:clamp(34px,4.5vw,60px)}button.btn{font:inherit;color:var(--ink);background:#02040c99;cursor:pointer}button.btn.s,button[aria-pressed=true]{background:var(--ink);color:var(--dark)}.panel article{margin:18px 0}.panel details{border-color:var(--line)}
+.panel{text-shadow:0 0 8px #02040c}@media(max-width:800px){#projects,#lab{padding-top:55vh}}
+.blast{position:fixed;inset:0;z-index:9;pointer-events:none;background:radial-gradient(circle,#fff,#7f9cff 18%,#4169e155 40%,transparent 65%);animation:boom 1.4s ease-out forwards}.blast::after{content:"";position:absolute;left:50%;top:50%;width:20vmax;height:20vmax;margin:-10vmax;border-radius:50%;border:3px solid #cdd8ff;box-shadow:0 0 40px #4169e1;animation:ring 1.4s ease-out forwards}
+@keyframes boom{0%{opacity:0;transform:scale(.05)}20%{opacity:1}100%{opacity:0;transform:scale(2.5)}}@keyframes ring{from{transform:scale(0)}to{transform:scale(8);opacity:0}}@media(prefers-reduced-motion:reduce){.blast{display:none}}
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:56px;align-content:center}.talk h2{font:700 clamp(52px,8vw,112px)/1 Oswald,sans-serif;text-transform:uppercase}.talk h2 i{color:#7f9cff;font-style:normal}.talk p{margin-bottom:24px;font-size:19px}.row{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}.row b{min-width:80px;font-weight:500}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;align-content:start}label.w{grid-column:1/-1}input,textarea{display:block;width:100%;margin-top:8px;padding:14px;background:#12151fdd;border:1px solid #ffffff30;border-radius:8px;color:var(--ink);font:inherit}form button{justify-self:start;padding:18px 32px;background:#1f5bff;color:#fff;border:0;font:500 16px Geist,sans-serif;cursor:pointer}
+.up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:10px;background:#1f5bff;display:grid;place-items:center;font-size:22px;z-index:6}
+.cur{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px;border-radius:50%;background:#6f8fff;box-shadow:0 0 10px #4169e1;pointer-events:none;z-index:10;opacity:0}.cur.big{transform:scale(2);opacity:.6!important}.spark{position:fixed;margin:-6px 0 0 -6px;border-radius:50%;background:#4169e1;pointer-events:none;z-index:10;opacity:0}.nocur input,.nocur textarea{cursor:text!important}
+.nocur,.nocur *{cursor:none!important}
+footer{text-align:center;padding:30px 6vw;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas><div class="glow"></div><div class="blast" aria-hidden="true"></div>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#lab">Future Lab</a><a href="#achievements">Achievements</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home" class="hero" data-s="0">
+<h1>Engineering<br>the Future.</h1>
+<div class="foot"><p>Rahul D.<br>Electronics &amp; Communication Engineering student, innovator and future pilot.</p>
+<div><a class="btn s" href="#projects">Explore My Work</a><a class="btn" href="#contact">Contact Me</a></div></div>
+</section>
+<section id="about" class="about" data-s="1">
+<h2>Learn continuously,<br>innovate fearlessly</h2>
+<div><p>I’m an engineering student at KPR Institute of Engineering and Technology, interested in electronics, embedded systems, IoT, robotics and software. I turn ideas into practical prototypes that solve real problems.</p>
+<p>My vision is to become an innovative engineer and pilot who makes a positive impact on society. Work together. Build the future.</p>
+<p>I learn best by building: connecting sensors, writing code, testing and fixing. Leading two projects has taught me to plan work, share tasks and explain ideas clearly.</p></div>
+<div class="stats"><div><b>2026–2030</b>B.E. ECE, KPRIET</div><div><b>2 projects</b>Led as Team Leader</div><div><b>IoT</b>Arduino and connected devices</div><div><b>Coimbatore</b>Tamil Nadu, India</div></div>
+</section>
+<section id="skills" data-s="6">
+<h2>Skills</h2>
+<div class="stats">
+<div><b>Programming</b>C (intermediate), Python (basic)</div>
+<div><b>Technical</b>Electronics, IoT, Arduino, ESP32, embedded systems, basic AI, hardware prototyping</div>
+<div><b>Professional</b>Leadership, problem-solving, teamwork, quick learning, project management, communication</div>
+<div><b>Tools</b>Arduino IDE, GitHub, GitHub Desktop, KiCad, Fusion 360, Word, Excel, PowerPoint</div>
+<div><b>Sensing and control</b>Reading GPS and LDR inputs, driving servo motors, sending GSM alerts</div>
+<div><b>Design</b>Circuit work in KiCad and 3D modelling in Fusion 360</div>
+</div>
+</section>
+<section id="projects" data-s="4">
+<div class="panel">
+<h2>Projects</h2>
+<div role="group" aria-label="Choose a project"><button class="btn" aria-pressed="true" data-p="0">FisherSafe360</button><button class="btn" aria-pressed="false" data-p="1">Solar Tracker</button></div>
+<article><h3>Smart fishing boat SOS and tracking</h3><p>Working prototype · Team Leader</p>
+<details open><summary>Problem</summary><p>Fishermen face emergencies at sea from unexpected weather, communication failures and navigation difficulties.</p></details>
+<details><summary>Features</summary><p>Live GPS tracking, GSM emergency SMS, automatic SOS notification concept, ESP32 monitoring and a Wi-Fi dashboard. Planned: LoRa and AI drift prediction.</p></details>
+<details><summary>Technologies</summary><p>ESP32, GPS module, GSM module, Arduino IDE, IoT, web dashboard.</p></details>
+<details><summary>How it works</summary><p>The GPS module gives the boat’s position to the ESP32. An SOS alert is sent as an SMS through GSM, and a Wi-Fi dashboard shows the system. GSM needs mobile coverage, so LoRa is planned as a future addition.</p></details></article>
+<article hidden><h3>Smart Solar Tracking System</h3><p>Completed · Team Leader</p>
+<details open><summary>What it does</summary><p>Turns a solar panel automatically according to sunlight intensity.</p></details>
+<details><summary>Features</summary><p>LDR light sensing, automatic sunlight detection, servo panel movement and alignment.</p></details>
+<details><summary>Technologies</summary><p>Arduino, LDR sensors, servo motors, embedded systems, electronics.</p></details>
+<details><summary>How it works</summary><p>The Arduino compares light readings from the LDR sensors and turns the servo towards the brighter side until the readings are balanced.</p></details></article>
+<p id="step" aria-live="polite"></p><button class="btn s" id="re">Rebuild the chip</button>
+</div>
+</section>
+<section id="lab" data-s="5"><div class="panel">
+<h2>Future Lab</h2><p>A vision of an advanced tech city: smart towers, connected streets, a sky ring and flying drones, assembled layer by layer.</p>
+<h3 style="margin-top:28px">My concept</h3>
+<h3 style="margin-top:20px">EARTH-SAR Rescue Robot</h3><p>Robotics and disaster management</p>
+<details open><summary>Goal</summary><p>A tracked robot to assist rescue teams in disaster-affected areas.</p></details>
+<details><summary>Proposed features</summary><p>Remote control, camera monitoring, live video, obstacle detection, human detection assistance, wireless communication.</p></details>
+<details><summary>Technologies</summary><p>ESP32, robotics, sensors, computer vision.</p></details>
+<details><summary>Why it matters</summary><p>A robot could look into unsafe or narrow spaces first, giving rescue teams information before people go in.</p></details>
+<details><summary>Current stage</summary><p>Concept only. It has not been built or tested.</p></details>
+</div></section>
+<section id="achievements" data-s="1"><h2>Achievements and learning</h2>
+<div class="stats">
+<div><b>Technical learning</b>Semiconductor technology, AI proficiency, ECE, IoT and embedded systems</div>
+<div><b>Project experience</b>Team Leader for FisherSafe360 and Smart Solar Tracking System</div>
+<div><b>Practical work</b>One completed Arduino system and one working ESP32 prototype</div>
+<div><b>Strengths</b>Leadership, innovation, problem-solving, team collaboration</div>
+</div></section>
+<section id="education" data-s="7"><h2>Education</h2>
+<h3>KPR Institute of Engineering and Technology</h3><p>B.E. Electronics and Communication Engineering<br>2026 to 2030, expected graduation 2030</p><h3 style="margin-top:24px">Areas of interest</h3><p>Electronics, embedded systems, IoT,<br>robotics and software development</p></section>
+<section id="contact" class="talk" data-s="3">
+<div><h2>Let’s create<br>together<i>.</i></h2>
+<p>I’m an electronics and communication student who likes building working prototypes. If you have an internship, a project or an idea to discuss, send me a message.</p>
+<a class="row" href="mailto:rahulgokulapriya@gmail.com"><b>Email</b>rahulgokulapriya@gmail.com</a>
+<a class="row" href="tel:+919361076408"><b>Phone</b>+91 93610 76408</a>
+<a class="row" href="https://www.linkedin.com/in/rahul-d-039456431" target="_blank" rel="noopener"><b>LinkedIn</b>Rahul D</a>
+<a class="row" href="https://github.com/RahulxSimon" target="_blank" rel="noopener"><b>GitHub</b>RahulxSimon</a></div>
+<form id="msg"><label>Your name<input name="n" required></label><label>Your email<input name="e" type="email" required></label><label class="w">Subject<input name="s" required></label><label class="w">Message<textarea name="m" rows="7" required></textarea></label><button>Send message →</button></form>
+</section>
+<a class="up" href="#home" aria-label="Back to top">↑</a>
+</main>
+<footer>Engineering the Future – Rahul D.<br>Electronics | Innovation | Technology | Aviation<br>© 2026 Rahul D. All Rights Reserved.</footer>
+<script>
+document.getElementById('msg').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),v=k=>d.get(k);location.href='mailto:rahulgokulapriya@gmail.com?subject='+encodeURIComponent(v('s'))+'&body='+encodeURIComponent(v('m')+'\n\nFrom: '+v('n')+' ('+v('e')+')')};
+if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const r=document.body.appendChild(document.createElement('div'));r.className='cur';document.documentElement.classList.add('nocur');const chain=Array.from({length:10},(_,i)=>{const d=document.body.appendChild(document.createElement('i'));d.className='spark';d.style.width=d.style.height=12-i+'px';return{d,x:0,y:0}});
+let tx,ty;
+addEventListener('pointermove',e=>{if(tx===undefined)chain.forEach(c=>{c.x=e.clientX;c.y=e.clientY;c.d.style.opacity=.9});tx=e.clientX;ty=e.clientY;r.style.opacity=1;r.style.left=tx+'px';r.style.top=ty+'px';r.classList.toggle('big',!!e.target.closest('a,button,summary'))});
+(function follow(){let x=tx,y=ty;if(x!==undefined)chain.forEach(c=>{c.x+=(x-c.x)*.35;c.y+=(y-c.y)*.35;x=c.x;y=c.y;c.d.style.left=x+'px';c.d.style.top=y+'px'});requestAnimationFrame(follow)})()}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const io=new IntersectionObserver(es=>{let n=0;es.forEach(({target:t,isIntersecting:v})=>{if(!v){t.seen=0;return}if(t.seen)return;t.seen=1;t.animate([{opacity:0,translate:'0 40px'},{opacity:1,translate:'0 0'}],{duration:600,delay:n++*110,easing:'ease-out',fill:'backwards'})})});
+document.querySelectorAll('section h2,section h3,.stats>div,.panel>p,.panel>div,.panel article,.panel details,#about p,#education>p,.talk p,.row,form>*').forEach(el=>io.observe(el))}
+const c=document.getElementById('c'),x=c.getContext('2d'),N=innerWidth<700?4500:13000,T=Math.PI*2,R=Math.random;
+let W,H,mx=0,my=0;
+const size=()=>{const d=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)};
+size();onresize=size;onpointermove=e=>{mx=e.clientX/W-.5;my=e.clientY/H-.5};
+const make=f=>Array.from({length:N},(_,i)=>f(i));
+const galaxy=make(i=>{const r=Math.pow(R(),1.6)*1.5,u=(i%3)*T/3+r*3.2+(R()-.5)*.7,z=r*Math.sin(u);return[r*Math.cos(u),z*.5+(R()-.5)*.08,z*.8]});
+const wave=make(i=>{const k=i%70,q=k/69*2-1,h=(.12+.7*Math.abs(Math.sin(k*.45)*Math.cos(k*.13)))*(1-q*q*.7);return[q*1.6,(R()*2-1)*h,(R()-.5)*.05]});
+const shapes=[galaxy,wave,galaxy,wave];
+const chip=make(i=>{const f=i/N,side=i%4,turn=(a,b,z)=>[...[[a,b],[-b,a],[-a,-b],[b,-a]][side],z],t=R(),n=Math.floor(R()*13)-6,u=n*.11,j=()=>(R()-.5)*.012;
+if(f<.3){if(i%3==0)return turn(t*1.7-.85,.85,R()<.5?.06:.16);const k=.5+t*.3;return turn(u*Math.min(1.15,.65+t*.7)+j(),k,.06)}
+if(f<.55){if(i%5==0)return turn(t*.9-.45,.45,R()<.5?-.14:-.06);const block=[[-.38,-.38,.34,.34],[.04,-.38,.34,.34],[-.38,.04,.76,.12],[-.38,.22,.22,.16],[-.11,.22,.22,.16],[.16,.22,.22,.16]][i%6],[bx,by,w,h]=block,g=Math.floor(R()*7)/6;return i%2?[bx+w*g,by+h*t,-.14]:[bx+w*t,by+h*g,-.14]}
+if(f<.7){if(i%4==0)return turn(u*.65+j()*2,.41+j()*2,-.15);return turn(u*(.65+t*.35)+j()/3,.41+t*.39,-.14-Math.sin(t*Math.PI)*.22+t*.2)}
+const e=(R()<.5?-.03:.03)+j();return turn(u+e,.85+Math.min(t,.6)*.45,.08+Math.max(0,t-.6)*.7)});
+shapes[4]=chip;
+const towers=Array.from({length:36},(_,k)=>{const X=(k%6-2.5)*.38,Z=((k/6|0)-2.5)*.38;return[X,Z,.18+Math.max(0,1.25-Math.hypot(X,Z))*(.6+R()*.55),.07+R()*.05,k%3]});
+const city=make(i=>{const f=i/N,t=R(),q=R()*T;
+if(f<.3){const l=(Math.floor(R()*7)-3)*.38,m=t*2.4-1.2,o=l+(R()<.5?-.025:.025);if(i%7==0){const r=1.3+(i%2)*.06;return[Math.cos(q)*r,.72,Math.sin(q)*r]}return i%2?[o,.7,m]:[m,.7,o]}
+if(f<.7){const[X,Z,h,w0,kind]=towers[i%36],up=(f<.55?t:1+t)*h/2,w=w0*(up>h*.65?.65:1),y=.7-up;
+if(kind==2){const r=w*(1.1-.4*up/h),a=i%4?Math.floor(R()*10)*T/10:q;return[X+Math.cos(a)*r,i%4?y:.7-Math.round(up*14)/14,Z+Math.sin(a)*r]}
+const a=R()<.5?-w:w,b=R()<.5?-w:w,s=(Math.floor(R()*4)/1.5-1)*w;if(i%4==0)return[X+a,y,Z+b];const fy=i%4==1?.7-Math.round(up*16)/16:y;return i%2?[X+(i%4==1?R()*2*w-w:s),fy,Z+b]:[X+a,fy,Z+(i%4==1?R()*2*w-w:s)]}
+if(f<.78){if(i%3==0){const n=i%4,r=.22-n*.04;return[Math.cos(q)*r,-.65-n*.18,Math.sin(q)*r]}return[(R()-.5)*.03,-.55-t*.85,(R()-.5)*.03]}
+if(f<.85){if(i%5==0){const a=(i%8)*T/8;return[Math.cos(a)*.62,.7-t*1.15,Math.sin(a)*.62]}if(i%5==1){const l=i%2?.19:-.19,m=t*1.14-.57;return i%4<2?[l,-.12,m]:[m,-.3,l]}const r=.58+(i%3)*.04;return[Math.cos(q)*r,-.45,Math.sin(q)*r]}
+const d=i%40,r=.5+(d%5)*.2,u=d*2.4+t*.14,w=i%3?0:(R()-.5)*.09;return[Math.cos(u)*(r+w),-.25-(d%6)*.15,Math.sin(u)*(r+w)]});
+shapes[5]=city;
+const parts=['Step 1 of 4: the substrate supports the die and carries connections','Step 2 of 4: the silicon die holds the transistor circuits','Step 3 of 4: fine bond wires link the die to the leads','Step 4 of 4: pins connect the chip to a circuit board','Chip assembled. A moulded package then protects it'],step=document.getElementById('step'),loose=make(()=>[(R()-.5)*5,(R()-.5)*4,(R()-.5)*2]);
+let t0=0,last,now=0;
+const rebuild=()=>{t0=now;loose.forEach((p,i)=>P[i]=[...p])};
+document.getElementById('re').onclick=rebuild;
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-p]').forEach(o=>o.setAttribute('aria-pressed',o==b));document.querySelectorAll('.panel article').forEach((a,i)=>a.hidden=i!=b.dataset.p);rebuild()});
+const mix=(a,b,t)=>a.map((v,k)=>v+(b[k]-v)*t),net=at=>Array.from({length:30},(_,k)=>at((k%6+(R()-.5)*.5*(k%6%5?1:0))/5,((k/6|0)+(R()-.5)*.5*((k/6|0)%4?1:0))/4));
+const lid=net((u,v)=>[-1+u+v,-.45-u*.3+v*.3,(v-u)*.3]),crown=net((u,v)=>[u-.5,-.28+v*(.55+.14*Math.sin(u*Math.PI)),-.2*Math.sin(u*Math.PI)]);
+shapes[6]=make(i=>{const f=i/N,t=R();
+if(f<.85){const m=f<.5?lid:crown,k=Math.floor(R()*30),o=[1,6,7,5][i%4],n=m[k+o]&&Math.abs((k+o)%6-k%6)<2?m[k+o]:m[k];return i%9==0?mix(m[k],m[k],0).map(v=>v+(R()-.5)*.045):mix(m[k],n,t)}
+if(t<.35)return[t*2.1,-.45+t*.25,-.05];if(t<.75)return[.74,-.36+(t-.35)*1.6,-.05];return[.74+(R()-.5)*.16*(t-.7)*3,.28+(t-.75)*1.7,-.05]});
+const seed=make(()=>{const u=R()*T,y=R()*2-1,r=Math.sqrt(1-y*y);return[r*Math.cos(u),y,r*Math.sin(u),R()]}),hue=[],lit=[];
+shapes[7]=make(()=>[0,0,0]);
+const lands=[[50,-100,20,34],[34,-98,13,18],[63,-150,8,14],[17,-92,8,7],[73,-40,10,15],[-8,-60,15,21],[-30,-63,17,9],[-48,-71,8,4],[17,8,17,23],[8,35,12,13],[-12,25,19,13],[-29,25,7,8],[-19,47,7,3],[49,16,10,24],[63,18,8,10],[61,95,13,70],[46,70,13,30],[34,103,13,19],[23,46,9,10],[22,79,9,10],[14,78,7,4],[16,102,9,7],[-2,113,4,15],[37,138,7,3],[-25,134,12,19],[-80,0,8,180]];
+const bag=lands.flatMap(b=>Array(Math.ceil(b[2]*Math.min(b[3],60)*Math.cos(b[0]*T/360)/25)).fill(b));
+const geo=make(i=>{const f=i/N,[x,y,z,w]=seed[i];if(f>=.7)return 0;const[la,lo,h,wd]=bag[Math.floor(R()*bag.length)],a=R()*T,r=Math.sqrt(R())*(1+.18*Math.sin(a*5+la));return[la+Math.sin(a)*r*h,lo+Math.cos(a)*r*wd]});
+const collide=ms=>{const spin=-77+ms*.008;shapes[7].forEach((p,i)=>{const f=i/N,[x,y,z,w]=seed[i],q=w*T;
+const at=(la,lo,r)=>{const A=la*T/360,B=(lo+spin)*T/360;return[r*Math.cos(A)*Math.sin(B),-r*Math.sin(A),-r*Math.cos(A)*Math.cos(B)]};let v,h=205,l=68;
+if(f<.7){v=at(...geo[i],1);h=195+(i%5)*6}
+else if(f<.8){v=i%2?at((i%11-5)*15,w*360,1):at(y*90,(i%12)*30,1);h=225;l=38}
+else if(f<.87){const r=1.04+Math.abs(y)*Math.abs(y)*.12;v=[r*Math.cos(q),r*Math.sin(q),0];h=218;l=45}
+else if(f<.97){const k=i%3,r=1.3+k*.13,tl=[.35,-.6,1.1][k],sat=i%8==0,o=sat?ms/(1400+k*500)+k*2+x*.04:q,X=r*Math.cos(o),Z=r*Math.sin(o);v=[X*Math.cos(tl),X*Math.sin(tl)+Z*.25+(sat?y*.03:0),Z];h=215;l=sat?95:42}
+else{const g=(ms/1200+(i%3)/3)%1;v=at(11+Math.sin(q)*g*9,77+Math.cos(q)*g*9,1.02);h=45;l=90-g*40}
+if(f<.8&&v[2]>0)l*=.3;else if(f>=.97&&v[2]>0)l=0;
+p[0]=v[0];p[1]=v[1];p[2]=v[2];hue[i]=h;lit[i]=l})};
+const P=shapes[0].map(()=>[(R()-.5)*4,(R()-.5)*4,(R()-.5)*4]);
+P.forEach(p=>{p[0]*=.01;p[1]*=.01;p[2]*=.01});
+const shards=Array.from({length:400},()=>[R()*T,.3+R(),R()]);let start;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function draw(t){
+let s=0;document.querySelectorAll('[data-s]').forEach(e=>{if(e.getBoundingClientRect().top<H*.5)s=+e.dataset.s});
+now=t;const ic=s==4||s==5,wide=W>800;if(s!==last){last=s;t0=t}
+const built=still?4:Math.floor((t-t0)/900);if(ic)step.textContent=parts[Math.min(built,4)];
+const a=s==7?(still?0:Math.sin(t/2500)*.3)+mx:ic?(still?0:Math.sin(t/2500)*.25)+mx*.5+(s==5?.6:0):(still?0:Math.sin(t/3000)*.5)+mx*.8,b=ic?(s==5?.5:.6)+my*.4:my*.5+(s==7?.3:0),S=Math.min(W,H)*(ic&&!wide?.36:.3),cx=W*(wide&&(ic||s==7)?.7:s==0&&wide?.62:.5),cy=H*(s==7&&!wide?.7:ic&&!wide?.28:.5);
+x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+if(start===undefined)start=t;const e=(t-start)/1800;
+if(!still&&e<1){const D=Math.hypot(W,H)*.6,o=1-(1-e)**3;x.lineWidth=2;shards.forEach(([g,v,w])=>{const r=o*v*D,l=(1-e)*60*v;x.strokeStyle=`hsla(${215+w*30},95%,${65+w*30}%,${1-e})`;x.beginPath();x.moveTo(W/2+Math.cos(g)*r,H/2+Math.sin(g)*r);x.lineTo(W/2+Math.cos(g)*(r+l),H/2+Math.sin(g)*(r+l));x.stroke()});x.lineWidth=1}
+if(s==5&&!still)for(let i=N*.85|0;i<N;i++){const p=city[i],C=Math.cos(.008),D=Math.sin(.008),X=p[0];p[0]=X*C-p[2]*D;p[2]=X*D+p[2]*C}
+if(s==7)collide(still?0:t-t0);
+P.forEach((p,i)=>{const f=i/N,g=ic&&(f<.3?0:f<.55?1:f<.7?2:3)>built?loose[i]:shapes[s][i],m=shapes[s]===wave&&!still?1+.35*Math.sin(t/280+g[0]*5):1;for(let k=0;k<3;k++)p[k]+=((k==1?g[k]*m:g[k])-p[k])*(still?1:s==7?.3:.03+(i%7)*.006);
+const X=p[0]*Math.cos(a)+p[2]*Math.sin(a),Z=p[2]*Math.cos(a)-p[0]*Math.sin(a),Y=p[1]*Math.cos(b)-Z*Math.sin(b),d=3/(3+Z);
+x.fillStyle=s==7?`hsla(${hue[i]},95%,${lit[i]}%,.75)`:ic?`hsla(${f<.3?232:f<.55?215:f<.7?200:225},90%,${f<.3?55:f<.55?68:f<.7?85:70}%,.8)`:`hsla(${225+p[0]*5},80%,${62-Z*8}%,${s==0?.9:s==6?.4:.65})`;x.fillRect(cx+X*S*d,cy+Y*S*d,(ic?1.2:1.6)*d,(ic?1.2:1.6)*d)});
+
+requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+</script></body></html>
